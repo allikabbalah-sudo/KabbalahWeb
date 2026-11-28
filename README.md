@@ -65,7 +65,7 @@ The script adds these events to `window.dataLayer` and also dispatches them as `
 | `lead_submitted` | Formspree accepts the request |
 | `form_error` | Sending fails |
 
-No analytics tool is installed. Do not add personal details to events. If you add analytics or advertising tags, update the Privacy Policy and check whether visitor consent is required.
+Google Tag Manager (`GTM-5BJ6KJS8`) is installed on both pages. The events reach an analytics tool only after you configure tags in the container: create a Custom Event trigger for each event name and publish the container. Do not add personal details to events. If you add analytics or advertising tags, update the Privacy Policy and check whether visitor consent is required.
 
 ## Checklist Before Launch
 
@@ -76,3 +76,15 @@ No analytics tool is installed. Do not add personal details to events. If you ad
 * [ ] Confirm that both arrive
 * [ ] Check the page on a phone and a computer
 * [ ] Review advertising platform policies before running paid campaigns
+
+## Custom Domain (Vercel)
+
+1. Buy a domain, then add it in the Vercel project under **Settings**, then **Domains**.
+2. Add the DNS records that Vercel shows at your domain provider.
+3. Choose one primary address (with or without `www`) and redirect the other to it. Also redirect the `vercel.app` address.
+4. In the `head` of `index.html` and `privacy.html`, add a `link` tag with `rel="canonical"` pointing to the full address of that page.
+5. In `index.html`, add an `og:url` meta tag with the same home page address.
+6. If Formspree restricts domains, add the new domain.
+7. Send a new test request and check every link.
+
+Add more languages or separate pages only after the main page converts well.
