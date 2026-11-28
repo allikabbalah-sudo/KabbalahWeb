@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Practical Kabbalah Guidance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0d0d0f;
+    --surface: #151519;
+    --text: #f4f1ea;
+    --muted: #bdb8ae;
+    --gold: #d4b273;
+    --gold-hover: #e6c98f;
+    --line: #2c2b30;
+    --field-line: #77737c;
+    --error: #ff9c91;
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --sans: "Inter", system-ui, sans-serif;
+    --header: 72px;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: var(--header); }
+  body { background: var(--bg); color: var(--text); font: 400 1.0625rem/1.7 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--gold-hover); outline-offset: 3px; }
+  .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+  .skip { position: absolute; left: 16px; top: -100px; background: var(--gold); color: var(--bg); padding: 10px 16px; z-index: 20; }
+  .skip:focus { top: 12px; }
+
+  /* Navigation */
+  header { position: sticky; top: 0; z-index: 10; background: rgba(13,13,15,.96); border-bottom: 1px solid var(--line); }
+  .nav { min-height: var(--header); display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
+  .brand { font: 600 1.4rem/1.2 var(--serif); text-decoration: none; letter-spacing: .01em; }
+  .links { display: flex; align-items: center; gap: 28px; list-style: none; font-size: .9rem; }
+  .links a { text-decoration: none; display: inline-block; padding: 8px 0; color: var(--muted); }
+  .links a:hover { color: var(--text); }
+  .links a.btn { color: var(--bg); font-size: .9rem; padding: 9px 18px; white-space: nowrap; }
+  .links a { white-space: nowrap; }
+
+  .btn { display: inline-block; background: var(--gold); color: var(--bg); border: 0; font: 600 1rem/1.4 var(--sans); text-decoration: none; text-align: center; padding: 17px 32px; border-radius: 2px; cursor: pointer; transition: background .2s; }
+  .btn:hover { background: var(--gold-hover); }
+  .btn:disabled { opacity: .65; cursor: wait; }
+
+  /* Type */
+  h1, h2, h3 { font-family: var(--serif); font-weight: 600; text-wrap: balance; }
+  h1 { font-size: clamp(2.5rem, 4.8vw, 4.25rem); line-height: 1.08; max-width: 960px; }
+  h2 { font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.12; }
+  h3 { font-size: 1.6rem; line-height: 1.25; margin-bottom: 10px; }
+  .eyebrow { color: var(--gold); font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 20px; }
+  .lead { color: var(--muted); font-size: 1.15rem; max-width: 62ch; }
+
+  section { padding: clamp(72px, 10vw, 128px) 0; border-bottom: 1px solid var(--line); }
+  .hero { padding-block: clamp(48px, 6vw, 80px); background: radial-gradient(ellipse at 85% 10%, rgba(212,178,115,.13), transparent 55%); }
+  .hero .lead { margin: 24px 0 32px; font-size: clamp(1.1rem, 2vw, 1.3rem); }
+  .micro { color: var(--muted); font-size: .875rem; max-width: 58ch; margin-top: 18px; padding-left: 16px; border-left: 2px solid var(--gold); }
+
+  .intro { display: grid; gap: 24px; margin-bottom: 56px; }
+  .cards { display: grid; gap: 20px; list-style: none; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--gold); padding: 32px 28px; }
+  .card p { color: var(--muted); }
+  .num { font: 500 1rem var(--serif); color: var(--gold); display: block; margin-bottom: 28px; letter-spacing: .12em; }
+  .note { margin-top: 28px; color: var(--muted); font-size: .875rem; max-width: 70ch; }
+
+  .alt { background: var(--surface); }
+  .alt .card { background: var(--bg); }
+  #about .intro { margin-bottom: 0; }
+  .faq { border-top: 1px solid var(--line); }
+  .faq details { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; font: 600 1.4rem/1.3 var(--serif); padding: 24px 0; }
+  summary::marker { color: var(--gold); }
+  .faq p { color: var(--muted); max-width: 70ch; padding-bottom: 24px; }
+  .bounds { list-style: none; border-top: 1px solid var(--line); }
+  .bounds li { display: grid; gap: 8px; padding: 32px 0; border-bottom: 1px solid var(--line); }
+  .bounds h3 { margin: 0; }
+  .bounds p { color: var(--muted); max-width: 62ch; }
+
+  .steps { list-style: none; display: grid; gap: 40px; margin: 56px 0 48px; counter-reset: step; }
+  .steps li { counter-increment: step; border-top: 1px solid var(--field-line); padding-top: 24px; }
+  .steps li::before { content: "Step " counter(step); display: block; color: var(--gold); font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 14px; }
+  .steps p { color: var(--muted); }
+
+  /* Form */
+  .form-grid { display: grid; gap: 48px; align-items: start; }
+  .form-grid .lead { margin-top: 20px; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--gold); padding: clamp(24px, 4vw, 44px); }
+  .field { margin-bottom: 22px; }
+  label { display: block; font-weight: 500; font-size: .95rem; margin-bottom: 8px; }
+  .hint { color: var(--muted); font-weight: 400; }
+  input, textarea { width: 100%; background: var(--bg); color: var(--text); border: 1px solid var(--field-line); border-radius: 2px; font: 400 1rem/1.5 var(--sans); padding: 14px; }
+  textarea { min-height: 130px; resize: vertical; }
+  input:focus, textarea:focus { border-color: var(--gold); }
+  [aria-invalid="true"] { border-color: var(--error); }
+  .error { color: var(--error); font-size: .875rem; margin-top: 6px; }
+  .error:empty { display: none; }
+  .hp { position: absolute; left: -9999px; }
+  .panel .btn { width: 100%; }
+  .fine { color: var(--muted); font-size: .85rem; margin-top: 16px; }
+  .status { margin-bottom: 16px; }
+  .success h3 { font-size: 2rem; }
+  .success p { color: var(--muted); margin-bottom: 20px; }
+  .success dl { border-top: 1px solid var(--line); margin-bottom: 24px; }
+  .success dl div { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .success dt { color: var(--gold); font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; }
+  .success dd { overflow-wrap: anywhere; white-space: pre-wrap; }
+  .success .preview { color: var(--error); border: 1px solid var(--error); padding: 12px 16px; }
+  [hidden] { display: none !important; }
+
+  footer { padding: 48px 0 56px; color: var(--muted); font-size: .875rem; }
+  footer .brand { color: var(--text); display: inline-block; margin-bottom: 14px; }
+  footer p { max-width: 78ch; margin-bottom: 10px; }
+
+  @media (min-width: 760px) {
+    .cards, .steps { grid-template-columns: repeat(3, 1fr); }
+    .steps { gap: 28px; }
+    .cards.four { grid-template-columns: repeat(2, 1fr); }
+    .bounds li { grid-template-columns: 1fr 1.6fr; gap: 40px; }
+  }
+  @media (min-width: 1050px) {
+    .cards.four { grid-template-columns: repeat(4, 1fr); }
+  }
+  @media (min-width: 900px) {
+    .intro { grid-template-columns: 1fr 1fr; gap: 64px; align-items: end; }
+    .form-grid { grid-template-columns: 1fr 1.15fr; gap: 72px; }
+  }
+  @media (max-width: 620px) {
+    :root { --header: 118px; }
+    .hero { padding-top: 32px; }
+    .eyebrow { margin-bottom: 14px; letter-spacing: .12em; }
+    h1 { font-size: clamp(2.1rem, 9vw, 2.7rem); }
+    .hero .lead { margin: 18px 0 24px; font-size: 1rem; line-height: 1.6; }
+    .nav { padding: 12px 0; }
+    .links { width: 100%; justify-content: space-between; gap: 12px; }
+    .hero .btn { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+<style>.legal{padding:56px 0 80px;max-width:760px}.legal h1{margin-bottom:12px}.legal h2{font-size:1.7rem;margin:40px 0 12px}.legal p{color:var(--muted);margin-bottom:12px}</style>
+</head>
+<body>
+<header><nav class="wrap nav" aria-label="Main"><a class="brand" href="index.html">Practical Kabbalah Guidance</a><ul class="links"><li><a href="index.html">Home</a></li><li><a class="btn" href="index.html#reading">Free Reading</a></li></ul></nav></header>
+<main class="wrap"><div class="legal">
+    <h1>Privacy Policy</h1>
+    <p>Last updated: November 28, 2026</p>
+    <h2>Who We Are</h2>
+    <p>This policy explains how [Business Name], operating Practical Kabbalah Guidance, handles personal information. Contact: [Contact Email].</p>
+    <h2>Information We Collect</h2>
+    <p>The details you submit: your name, your WhatsApp number or email address, and any description of your situation.</p>
+    <p>If you continue to a reading, we may ask for further details such as dates of birth, given names and mothers' names.</p>
+    <p>Your description may include sensitive information about your relationship. Share only what is needed. Share details about another person only where you are permitted to do so.</p>
+    <h2>How We Use It</h2>
+    <p>To review your request, contact you, provide readings and guidance, protect the service against misuse, and meet legal obligations. We rely on your consent, which you may withdraw at any time. You are not legally required to give us information, but without a name and one contact method we cannot respond.</p>
+    <h2>Sharing</h2>
+    <p>We do not sell your personal information. It is accessible to the family members who handle your case and to providers that help us operate, such as website hosting, Formspree (which receives and processes form submissions), email and WhatsApp. We may also disclose it where the law requires.</p>
+    <p>This site loads fonts from Google Fonts, so Google receives technical data such as your IP address. These providers may process data in other countries under their own terms.</p>
+    <h2>Retention and Security</h2>
+    <p>We keep inquiry details for up to [Retention Period] after our last contact, unless a longer period is required by law. We take reasonable measures to protect your information, but no method of transmission or storage is completely secure.</p>
+    <h2>Your Rights</h2>
+    <p>Depending on where you live, you may ask to access, correct or delete your information, object to its use, or complain to your local privacy authority. Write to [Contact Email].</p>
+    <h2>Age</h2>
+    <p>This service is intended for adults aged 18 and over.</p>
+    <h2>Changes</h2>
+    <p>We may update this policy. The date above shows the latest version.</p>
+</div></main>
+</body>
+</html>
