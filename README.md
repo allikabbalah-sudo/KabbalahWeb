@@ -1,90 +1,49 @@
-# Practical Kabbalah Guidance Landing Page
+# Cohen Family — Kabbalistic Relationship & Marriage Guidance Landing Page
 
-A static landing page that collects requests for a free reading and case assessment. No build step, packages or server code are required.
+A responsive static landing page ready for Vercel.
 
 ## Files
+- `index.html` — complete landing page, styles, responsive navigation and Formspree lead form
+- `privacy.html` — starter privacy policy page
+- `vercel.json` — Vercel static hosting configuration
+- `package.json` — minimal project scripts
 
-| File | Purpose |
-| --- | --- |
-| `index.html` | Landing page, styles, form and script |
-| `privacy.html` | Privacy Policy |
-| `README.md` | This guide |
+## Form integration
+The form posts to:
 
-## Publish
+`https://formspree.io/f/xppdeper`
 
-1. Complete the checklist at the end of this guide.
-2. Upload `index.html` and `privacy.html` to the same folder on any static web host.
-3. Open the live `https` address and send a test request.
+It uses Formspree's JSON/AJAX submission pattern. The form includes:
+- Full name
+- WhatsApp number
+- Email
+- Relationship situation
+- Main goal
+- Optional message
+- Honeypot spam field (`_gotcha`)
 
-To preview the design locally, open `index.html` in a browser. Test form submissions on the live site.
+Client-side validation requires at least one contact method (WhatsApp or email).
 
-## Form
+Before launch:
+1. Sign in to Formspree and verify that `xppdeper` is the intended form endpoint.
+2. Submit a test lead and confirm it appears in the correct Formspree inbox.
+3. Replace or supplement the privacy policy contact instructions with a real, monitored contact method and verify the policy against your actual practices.
+4. Add your final custom domain and social sharing image if desired.
 
-Submissions are sent to Formspree at `https://formspree.io/f/xppdeper`.
+## Deploy to Vercel
+1. Extract the ZIP.
+2. Upload the project to a GitHub repository, or use Vercel's project import flow.
+3. In Vercel, create a new project and select the repository.
+4. Framework preset: **Other**.
+5. Build command: leave empty (or use `npm run build`).
+6. Output directory: `.`.
+7. Deploy.
 
-| Field | Name sent | Rule |
-| --- | --- | --- |
-| Full Name | `name` | Required |
-| WhatsApp Number | `whatsapp` | WhatsApp or email required; 7 to 15 digits |
-| Email Address | `email` | WhatsApp or email required; valid format |
-| Situation | `situation` | Optional; up to 1500 characters |
+No environment variables are required for this static version.
 
-Empty fields are not sent. Each request includes the subject "New free reading request". The hidden `_gotcha` field helps block spam.
 
-To change the endpoint, update both places in `index.html`:
+## Contact links
+- Floating WhatsApp button: https://wa.me/972552627612
+- Contact and privacy email: Alli.kabbalah@gmail.com
 
-1. `CONFIG.endpoint` in the script
-2. The `action` attribute of the form with the id `lead-form`
-
-## Troubleshooting
-
-When Formspree rejects a request, the page shows an error code. The browser Console (F12) shows the details.
-
-| Symptom | What to check |
-| --- | --- |
-| Error code 403 | In the Formspree form settings, check reCAPTCHA and any domain restriction |
-| Error code 422 | Check the submitted values and the Console message |
-| Error with no code | Check the connection, ad blockers and that you are testing on the live site |
-| Success but no email | Check the Formspree submissions list, notification address and spam folder |
-
-## Editing
-
-* **Text:** edit the HTML in `index.html`. Keep the disclaimers, and do not add guaranteed outcomes.
-* **Colors and fonts:** edit the variables under `:root` in the `style` block. `privacy.html` has its own copy of the styles, so update both files.
-* **New form field:** add an input with a `name` attribute. For validation, add a rule to `rules` and copy the error element pattern used by the existing fields. To show it in the confirmation, add it to `labels`.
-
-## Analytics
-
-The script adds these events to `window.dataLayer` and also dispatches them as `pkg:track` events on `document`:
-
-| Event | When |
-| --- | --- |
-| `cta_click` | A reading button is clicked |
-| `form_start` | The visitor first enters the form |
-| `form_invalid` | Validation fails |
-| `lead_submitted` | Formspree accepts the request |
-| `form_error` | Sending fails |
-
-Google Tag Manager (`GTM-5BJ6KJS8`) is installed on both pages. The events reach an analytics tool only after you configure tags in the container: create a Custom Event trigger for each event name and publish the container. Do not add personal details to events. If you add analytics or advertising tags, update the Privacy Policy and check whether visitor consent is required.
-
-## Checklist Before Launch
-
-* [ ] Replace `[Business Name]`, `[Contact Email]` and `[Retention Period]` in `privacy.html`
-* [ ] Have the Privacy Policy reviewed by a lawyer
-* [ ] Confirm that the experience described under "Who Reads Your Case" is accurate
-* [ ] Send test requests with only a phone number and with only an email
-* [ ] Confirm that both arrive
-* [ ] Check the page on a phone and a computer
-* [ ] Review advertising platform policies before running paid campaigns
-
-## Custom Domain (Vercel)
-
-1. Buy a domain, then add it in the Vercel project under **Settings**, then **Domains**.
-2. Add the DNS records that Vercel shows at your domain provider.
-3. Choose one primary address (with or without `www`) and redirect the other to it. Also redirect the `vercel.app` address.
-4. In the `head` of `index.html` and `privacy.html`, add a `link` tag with `rel="canonical"` pointing to the full address of that page.
-5. In `index.html`, add an `og:url` meta tag with the same home page address.
-6. If Formspree restricts domains, add the new domain.
-7. Send a new test request and check every link.
-
-Add more languages or separate pages only after the main page converts well.
+The WhatsApp button opens a direct chat in a new tab. Email links open the visitor’s email application. Formspree notification delivery is managed in the Formspree account settings, separately from the public contact email displayed on the site.

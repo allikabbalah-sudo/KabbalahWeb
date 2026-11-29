@@ -1,550 +1,523 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5BJ6KJS8');</script>
-<!-- End Google Tag Manager -->
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Practical Kabbalah Guidance | Free Relationship Reading</title>
-<meta name="description" content="Structured Practical Kabbalah guidance for commitment and marriage. Request a free reading and case assessment. No guaranteed outcomes.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Practical Kabbalah Guidance | Free Relationship Reading">
-<meta property="og:description" content="Structured Practical Kabbalah guidance for commitment and marriage. Request a free reading and case assessment.">
-<meta name="theme-color" content="#0d0d0f">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #0d0d0f;
-    --surface: #151519;
-    --text: #f4f1ea;
-    --muted: #bdb8ae;
-    --gold: #d4b273;
-    --gold-hover: #e6c98f;
-    --line: #2c2b30;
-    --field-line: #77737c;
-    --error: #ff9c91;
-    --serif: "Cormorant Garamond", Georgia, serif;
-    --sans: "Inter", system-ui, sans-serif;
-    --header: 72px;
-  }
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; scroll-padding-top: var(--offset, var(--header)); }
-  body { background: var(--bg); color: var(--text); font: 400 1.0625rem/1.7 var(--sans); -webkit-font-smoothing: antialiased; }
-  a { color: inherit; }
-  :focus-visible { outline: 3px solid var(--gold-hover); outline-offset: 3px; }
-  .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
-  .skip { position: absolute; left: 16px; top: -100px; background: var(--gold); color: var(--bg); padding: 10px 16px; z-index: 20; }
-  .skip:focus { top: 12px; }
-
-  /* Navigation */
-  header { position: sticky; top: 0; z-index: 10; background: rgba(13,13,15,.96); border-bottom: 1px solid var(--line); }
-  .nav { min-height: var(--header); display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
-  .brand { font: 600 1.4rem/1.2 var(--serif); text-decoration: none; letter-spacing: .01em; }
-  .links { display: flex; align-items: center; gap: 28px; list-style: none; font-size: .9rem; }
-  .links a { text-decoration: none; display: inline-block; padding: 8px 0; color: var(--muted); }
-  .links a:hover { color: var(--text); }
-  .links a.btn { color: var(--bg); font-size: .9rem; padding: 9px 18px; white-space: nowrap; }
-  .links a { white-space: nowrap; }
-
-  .btn { display: inline-block; background: var(--gold); color: var(--bg); border: 0; font: 600 1rem/1.4 var(--sans); text-decoration: none; text-align: center; padding: 17px 32px; border-radius: 2px; cursor: pointer; transition: background .2s; }
-  .btn:hover { background: var(--gold-hover); }
-  .btn:disabled { opacity: .65; cursor: wait; }
-
-  /* Type */
-  h1, h2, h3 { font-family: var(--serif); font-weight: 600; text-wrap: balance; }
-  h1 { font-size: clamp(2.5rem, 4.8vw, 4.25rem); line-height: 1.08; max-width: 960px; }
-  h2 { font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.12; }
-  h3 { font-size: 1.6rem; line-height: 1.25; margin-bottom: 10px; }
-  .eyebrow { color: var(--gold); font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 20px; }
-  .lead { color: var(--muted); font-size: 1.15rem; max-width: 62ch; }
-
-  section { padding: clamp(72px, 10vw, 128px) 0; border-bottom: 1px solid var(--line); }
-  .hero { padding-block: clamp(48px, 6vw, 80px); background: radial-gradient(ellipse at 85% 10%, rgba(212,178,115,.13), transparent 55%); }
-  .hero .lead { margin: 24px 0 32px; font-size: clamp(1.1rem, 2vw, 1.3rem); }
-  .micro { color: var(--muted); font-size: .875rem; max-width: 58ch; margin-top: 18px; padding-left: 16px; border-left: 2px solid var(--gold); }
-
-  .intro { display: grid; gap: 24px; margin-bottom: 56px; }
-  .cards { display: grid; gap: 20px; list-style: none; }
-  .card { background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--gold); padding: 32px 28px; }
-  .card p { color: var(--muted); }
-  .num { font: 500 1rem var(--serif); color: var(--gold); display: block; margin-bottom: 28px; letter-spacing: .12em; }
-  .note { margin-top: 28px; color: var(--muted); font-size: .875rem; max-width: 70ch; }
-
-  .alt { background: var(--surface); }
-  .alt .card { background: var(--bg); }
-  h4 { font: 600 1.35rem/1.3 var(--serif); margin-bottom: 8px; }
-  .sub { font-size: 2rem; margin: 64px 0 24px; }
-  .outline-note { color: var(--muted); margin: -12px 0 24px; font-size: .9rem; }
-  .bounds h4 { margin: 0; }
-  #how > .wrap > .btn { margin-top: 40px; }
-  .faq { border-top: 1px solid var(--line); }
-  .faq details { border-bottom: 1px solid var(--line); }
-  summary { cursor: pointer; font: 600 1.4rem/1.3 var(--serif); padding: 24px 0; }
-  summary::marker { color: var(--gold); }
-  .faq p { color: var(--muted); max-width: 70ch; padding-bottom: 24px; }
-  .bounds { list-style: none; border-top: 1px solid var(--line); }
-  .bounds li { display: grid; gap: 8px; padding: 32px 0; border-bottom: 1px solid var(--line); }
-  .bounds h3 { margin: 0; }
-  .bounds p { color: var(--muted); max-width: 62ch; }
-
-  .steps { list-style: none; display: grid; gap: 40px; margin: 56px 0 48px; counter-reset: step; }
-  .steps li { counter-increment: step; border-top: 1px solid var(--field-line); padding-top: 24px; }
-  .steps li::before { content: "Step " counter(step); display: block; color: var(--gold); font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 14px; }
-  .steps p { color: var(--muted); }
-
-  /* Form */
-  .form-grid { display: grid; gap: 48px; align-items: start; }
-  .form-grid .lead { margin-top: 20px; }
-  .panel { background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--gold); padding: clamp(24px, 4vw, 44px); }
-  .field { margin-bottom: 22px; }
-  label { display: block; font-weight: 500; font-size: .95rem; margin-bottom: 8px; }
-  .hint { color: var(--muted); font-weight: 400; }
-  input, textarea { width: 100%; background: var(--bg); color: var(--text); border: 1px solid var(--field-line); border-radius: 2px; font: 400 1rem/1.5 var(--sans); padding: 14px; }
-  textarea { min-height: 130px; resize: vertical; }
-  input:focus, textarea:focus { border-color: var(--gold); }
-  [aria-invalid="true"] { border-color: var(--error); }
-  .error { color: var(--error); font-size: .875rem; margin-top: 6px; }
-  .error:empty { display: none; }
-  .hp { position: absolute; left: -9999px; }
-  .panel .btn { width: 100%; }
-  .fine { color: var(--muted); font-size: .85rem; margin-top: 16px; }
-  .status { margin-bottom: 16px; }
-  .success h3 { font-size: 2rem; }
-  .success p { color: var(--muted); margin-bottom: 20px; }
-  .success dl { border-top: 1px solid var(--line); margin-bottom: 24px; }
-  .success dl div { padding: 12px 0; border-bottom: 1px solid var(--line); }
-  .success dt { color: var(--gold); font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; }
-  .success dd { overflow-wrap: anywhere; white-space: pre-wrap; }
-  [hidden] { display: none !important; }
-
-  footer { padding: 48px 0 56px; color: var(--muted); font-size: .875rem; }
-  footer .brand { color: var(--text); display: inline-block; margin-bottom: 14px; }
-  footer p { max-width: 78ch; margin-bottom: 10px; }
-
-  @media (min-width: 760px) {
-    .steps { grid-template-columns: repeat(3, 1fr); }
-    .steps { gap: 28px; }
-    .cards.four { grid-template-columns: repeat(2, 1fr); }
-    .bounds li { grid-template-columns: 1fr 1.6fr; gap: 40px; }
-  }
-  @media (min-width: 1050px) {
-    .cards.four { grid-template-columns: repeat(4, 1fr); }
-  }
-  @media (min-width: 900px) {
-    .cards:not(.four) { grid-template-columns: repeat(3, 1fr); }
-    .intro { grid-template-columns: 1fr 1fr; gap: 64px; align-items: end; }
-    .form-grid { grid-template-columns: 1fr 1.15fr; gap: 72px; }
-  }
-  @media (max-width: 620px) {
-    :root { --header: 118px; --offset: 119px; }
-    .hero { padding-top: 32px; }
-    .eyebrow { margin-bottom: 14px; letter-spacing: .12em; }
-    h1 { font-size: clamp(2.1rem, 9vw, 2.7rem); }
-    .hero .lead { margin: 18px 0 24px; font-size: 1rem; line-height: 1.6; }
-    .nav { padding: 12px 0; }
-    .links { width: 100%; justify-content: space-between; gap: 12px; }
-    .hero .btn { width: 100%; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    * { transition: none !important; }
-  }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11120f">
+  <meta name="description" content="Cohen Family offers Kabbalistic guidance for relationships and marriage, grounded in a family tradition passed down through generations. Begin with a free individual reading.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cohen Family | Kabbalistic Guidance for Relationships & Marriage">
+  <meta property="og:description" content="A family Kabbalistic tradition passed down through generations, applied to understanding relationships, marriage and personal connection.">
+  <title>Cohen Family | Kabbalistic Guidance for Relationships & Marriage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #11120f; --bg2: #171914; --panel: #1c1e18; --panel2: #22241d;
+      --ink: #f3f0e7; --muted: #b9b7aa; --soft: #8e9183; --gold: #c9ad72;
+      --gold2: #e0c991; --line: rgba(201,173,114,.22); --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif; --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body { margin: 0; color: var(--ink); background: var(--bg); font-family: var(--sans); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    .wrap { width: min(var(--max), calc(100% - 44px)); margin: 0 auto; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; color: var(--gold2); font-size: 11px; font-weight: 700; letter-spacing: .19em; text-transform: uppercase; }
+    .eyebrow:before { content: ""; width: 30px; height: 1px; background: var(--gold); }
+    h1,h2,h3,p { margin-top: 0; }
+    h1,h2,h3 { font-family: var(--serif); font-weight: 400; line-height: 1.14; }
+    h1 { font-size: clamp(43px, 6vw, 76px); letter-spacing: -.035em; max-width: 760px; margin: 25px 0 24px; }
+    h2 { font-size: clamp(34px, 4.2vw, 53px); letter-spacing: -.025em; margin: 17px 0 20px; }
+    h3 { font-size: 25px; margin-bottom: 12px; }
+    p { color: var(--muted); }
+    .gold { color: var(--gold2); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 54px; padding: 0 25px; border: 1px solid var(--gold); background: var(--gold); color: #171710; font-size: 12px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; transition: .2s ease; cursor: pointer; }
+    .btn:hover { background: var(--gold2); border-color: var(--gold2); transform: translateY(-2px); }
+    .btn-outline { background: transparent; color: var(--ink); border-color: rgba(243,240,231,.32); }
+    .btn-outline:hover { color: #171710; border-color: var(--gold2); }
+    .arrow { font-size: 18px; line-height: 1; }
+    header { position: sticky; top: 0; z-index: 20; background: rgba(17,18,15,.92); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,.07); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-family: var(--serif); font-size: 22px; letter-spacing: .02em; white-space: nowrap; }
+    .brand-mark { width: 31px; height: 31px; border: 1px solid var(--gold); transform: rotate(45deg); display: grid; place-items: center; }
+    .brand-mark span { width: 11px; height: 11px; border: 1px solid var(--gold); display: block; }
+    .nav-links { display: flex; align-items: center; gap: 30px; color: var(--muted); font-size: 12px; }
+    .nav-links a:hover { color: var(--gold2); }
+    .nav .btn { min-height: 42px; padding: 0 17px; font-size: 10px; }
+    .menu-toggle { display: none; background: none; color: var(--ink); border: 1px solid var(--line); padding: 8px 11px; }
+    .hero { position: relative; overflow: hidden; min-height: 690px; display: flex; align-items: center; border-bottom: 1px solid var(--line); }
+    .hero:before { content: ""; position: absolute; width: 760px; height: 760px; right: -80px; top: -40px; border: 1px solid rgba(201,173,114,.13); border-radius: 50%; box-shadow: 0 0 0 55px rgba(201,173,114,.025), 0 0 0 110px rgba(201,173,114,.02), 0 0 0 165px rgba(201,173,114,.015); }
+    .hero:after { content: ""; position: absolute; right: 115px; top: 85px; width: 420px; height: 500px; opacity: .45; background: radial-gradient(ellipse at center, rgba(201,173,114,.16), transparent 68%); pointer-events: none; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 40px; align-items: center; position: relative; z-index: 1; padding: 90px 0 100px; }
+    .hero-copy { max-width: 740px; }
+    .hero-copy > p { max-width: 620px; font-size: 17px; line-height: 1.8; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin: 32px 0 25px; }
+    .micro { color: var(--soft); font-size: 12px; }
+    .hero-art { position: relative; min-height: 410px; display: grid; place-items: center; }
+    .seal { width: min(100%, 390px); aspect-ratio: 1; position: relative; display: grid; place-items: center; }
+    .seal svg { width: 100%; height: 100%; overflow: visible; }
+    .seal-caption { position: absolute; bottom: 2px; left: 0; right: 0; text-align: center; color: var(--gold2); font-family: var(--serif); font-size: 15px; letter-spacing: .14em; text-transform: uppercase; }
+    .trust-strip { background: #191b16; border-bottom: 1px solid var(--line); }
+    .trust-items { display: grid; grid-template-columns: repeat(3,1fr); }
+    .trust-item { padding: 23px 25px; text-align: center; color: var(--muted); font-size: 12px; letter-spacing: .04em; border-right: 1px solid var(--line); }
+    .trust-item:last-child { border: 0; }
+    .trust-item strong { display: block; color: var(--gold2); font-family: var(--serif); font-size: 19px; font-weight: 400; margin-bottom: 4px; }
+    section { padding: 105px 0; }
+    .section-head { max-width: 720px; margin-bottom: 48px; }
+    .section-head p { max-width: 650px; font-size: 16px; }
+    .two-col { display: grid; grid-template-columns: .9fr 1.1fr; gap: 90px; align-items: start; }
+    .side-note { border-left: 1px solid var(--gold); padding: 8px 0 8px 25px; color: var(--muted); font-family: var(--serif); font-size: 22px; line-height: 1.5; }
+    .cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+    .card { background: linear-gradient(145deg, var(--panel), #171914); border: 1px solid var(--line); padding: 30px; min-height: 245px; }
+    .card-num { color: var(--gold); font-family: var(--serif); font-size: 17px; margin-bottom: 27px; }
+    .card p { margin-bottom: 0; font-size: 14px; }
+    .dark-section { background: var(--bg2); border-top: 1px solid rgba(255,255,255,.04); border-bottom: 1px solid rgba(255,255,255,.04); }
+    .steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 35px; counter-reset: step; }
+    .step { border-top: 1px solid var(--gold); padding-top: 22px; }
+    .step .num { font-family: var(--serif); color: var(--gold); font-size: 34px; margin-bottom: 22px; }
+    .step p { font-size: 14px; }
+    .approach-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .approach { padding: 28px 30px; background: var(--panel); border: 1px solid rgba(255,255,255,.06); }
+    .approach h3 { font-size: 22px; }
+    .approach p { margin: 0; font-size: 14px; }
+    .quote-band { padding: 65px 0; background: #202119; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: center; }
+    .quote-band blockquote { max-width: 850px; margin: 0 auto; color: var(--ink); font: 400 clamp(25px,3.2vw,38px)/1.4 var(--serif); }
+    .quote-band p { margin: 17px 0 0; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold2); }
+    .fit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .fit { padding: 30px; border: 1px solid var(--line); background: var(--panel); }
+    .fit h3 { display: flex; align-items: center; gap: 12px; }
+    .fit h3:before { content: ""; width: 7px; height: 7px; background: var(--gold); border-radius: 50%; }
+    .fit p { margin: 0; font-size: 14px; }
+    .faq { max-width: 850px; border-top: 1px solid var(--line); }
+    details { border-bottom: 1px solid var(--line); padding: 22px 0; }
+    summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 25px; color: var(--ink); font-family: var(--serif); font-size: 21px; }
+    summary::-webkit-details-marker { display: none; }
+    summary:after { content: "+"; color: var(--gold); font-family: var(--sans); font-size: 23px; }
+    details[open] summary:after { content: "−"; }
+    details p { max-width: 760px; margin: 15px 35px 0 0; font-size: 14px; }
+    .form-section { background: radial-gradient(ellipse at 75% 25%, rgba(201,173,114,.10), transparent 35%), #191b16; border-top: 1px solid var(--line); }
+    .form-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 75px; align-items: start; }
+    .form-intro p { max-width: 440px; }
+    .form-points { margin: 30px 0 0; padding: 0; list-style: none; }
+    .form-points li { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.08); color: var(--muted); font-size: 13px; }
+    .form-points li:before { content: "✦"; color: var(--gold); margin-right: 12px; }
+    form { background: #20221b; border: 1px solid var(--line); padding: 35px; }
+    .field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
+    .field { margin-bottom: 18px; }
+    label { display: block; color: #e4dfd1; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 8px; }
+    input,select,textarea { width: 100%; border: 1px solid rgba(255,255,255,.15); border-radius: 0; background: #171914; color: var(--ink); padding: 14px 14px; outline: none; min-height: 49px; }
+    input:focus,select:focus,textarea:focus { border-color: var(--gold); }
+    input::placeholder,textarea::placeholder { color: #777a6f; }
+    select { color: var(--muted); }
+    textarea { min-height: 112px; resize: vertical; }
+    .form-help { color: var(--soft); font-size: 11px; margin: -7px 0 18px; }
+    .checkline { display: flex; gap: 10px; align-items: flex-start; margin: 8px 0 22px; color: var(--muted); font-size: 11px; }
+    .checkline input { width: 15px; min-height: 15px; margin-top: 3px; accent-color: var(--gold); }
+    .checkline a { color: var(--gold2); text-decoration: underline; }
+    form .btn { width: 100%; }
+    .form-status { display: none; margin-top: 18px; padding: 14px 16px; border: 1px solid var(--line); color: var(--ink); font-size: 13px; }
+    .form-status.show { display: block; }
+    .form-status.error { border-color: #a76e5f; }
+    .honeypot { position: absolute; left: -5000px; width: 1px; height: 1px; overflow: hidden; }
+    .floating-whatsapp { position: fixed; right: 24px; bottom: 24px; z-index: 50; width: 62px; height: 62px; display: grid; place-items: center; border-radius: 50%; background: #25D366; color: #fff; box-shadow: 0 8px 28px rgba(0,0,0,.38); transition: transform .2s ease, box-shadow .2s ease; }
+    .floating-whatsapp:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(0,0,0,.48); }
+    .floating-whatsapp svg { width: 31px; height: 31px; display: block; }
+    .contact-email { color: var(--gold2); text-decoration: underline; text-underline-offset: 3px; }
+    .contact-email:hover { color: var(--ink); }
+    footer { padding: 35px 0; border-top: 1px solid rgba(255,255,255,.08); }
+    .footer-row { display: flex; justify-content: space-between; align-items: center; gap: 25px; color: var(--soft); font-size: 11px; }
+    .footer-links { display: flex; gap: 22px; }
+    .footer-links a:hover { color: var(--gold2); }
+    .disclaimer { max-width: 780px; font-size: 11px; color: #777a70; margin: 24px 0 0; }
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr .55fr; gap: 15px; }
+      .hero-art { min-height: 300px; }
+      .two-col,.form-layout { gap: 42px; }
+      .nav-links { gap: 16px; }
+      .cards { gap: 10px; }
+      .card { padding: 23px; }
+    }
+    @media (max-width: 700px) {
+      .wrap { width: min(100% - 34px, var(--max)); }
+      .nav { min-height: 66px; }
+      .menu-toggle { display: block; }
+      .nav-links { display: none; position: absolute; top: 66px; left: 0; right: 0; padding: 20px 24px 25px; background: #171914; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 18px; }
+      .nav-links.open { display: flex; }
+      .nav-links .btn { width: 100%; }
+      .hero { min-height: auto; }
+      .hero-grid { display: block; padding: 75px 0 70px; }
+      .hero-art { min-height: 220px; margin: 35px auto 0; max-width: 260px; }
+      .seal-caption { font-size: 10px; }
+      .hero:before { width: 450px; height: 450px; right: -250px; top: 230px; }
+      .hero:after { right: -80px; top: 280px; }
+      .hero-copy > p { font-size: 15px; }
+      .hero-actions .btn { width: 100%; }
+      .trust-items { grid-template-columns: 1fr; }
+      .trust-item { border-right: 0; border-bottom: 1px solid var(--line); padding: 16px; }
+      section { padding: 75px 0; }
+      .two-col,.form-layout { grid-template-columns: 1fr; gap: 30px; }
+      .cards,.steps { grid-template-columns: 1fr; }
+      .card { min-height: auto; }
+      .card-num { margin-bottom: 13px; }
+      .approach-grid,.fit-grid,.field-grid { grid-template-columns: 1fr; gap: 0; }
+      .approach { margin-bottom: 12px; }
+      form { padding: 24px 19px; }
+      .footer-row { flex-direction: column; align-items: flex-start; }
+      .footer-links { flex-wrap: wrap; }
+      .floating-whatsapp { right: 16px; bottom: 16px; width: 56px; height: 56px; }
+      h1 { font-size: clamp(42px, 12vw, 59px); }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *,*:before,*:after { transition: none !important; } }
+  </style>
 </head>
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5BJ6KJS8"
-height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-<a class="skip" href="#main">Skip to content</a>
-
 <header>
-  <nav class="wrap nav" aria-label="Main">
-    <a class="brand" href="#top">Practical Kabbalah Guidance</a>
-    <ul class="links">
-      <li><a href="#how">How It Works</a></li>
-      <li><a href="#boundaries">Boundaries</a></li>
-      <li><a class="btn" href="#reading" data-cta="nav">Free Reading</a></li>
-    </ul>
-  </nav>
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="Cohen Family home"><span class="brand-mark"><span></span></span> Cohen Family</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#family-heritage">Our Family</a>
+      <a href="#services">Guidance</a>
+      <a href="#approach">Our Approach</a>
+      <a href="#reading">The Reading</a>
+      <a href="#process">How It Works</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn" href="#free-reading">Request a Free Reading <span class="arrow">↗</span></a>
+    </nav>
+  </div>
 </header>
 
-<main id="main">
-  <section class="hero" id="top">
-    <div class="wrap">
-      <p class="eyebrow">Commitment, Marriage and Relationship Dynamics</p>
-      <h1>Practical Kabbalah Love Binding: Structured Guidance for Lasting Commitment</h1>
-      <p class="lead">An authoritative look at how Kabbalistic relationship binding works, when it applies, and how a free initial reading evaluates your situation before any step is taken.</p>
-      <a class="btn" href="#reading" data-cta="hero">Request Your Free Reading</a>
-      <p class="micro">Every case is assessed individually. A reading clarifies feasibility and alignment; it does not guarantee specific outcomes or force free will.</p>
-    </div>
-  </section>
-
-  <section id="definition" aria-labelledby="definition-title">
-    <div class="wrap">
-      <div class="intro">
-        <h2 id="definition-title">How Practical Kabbalah Binding Is Defined</h2>
-        <p class="lead">In Practical Kabbalah, the binding process is approached as a structured energetic process aimed at strengthening attachment, deepening emotional resonance, and supporting long term commitment or marriage. Rather than acting as a shortcut, the framework looks at the existing dynamic between two people and the conditions required for durable stability.</p>
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">A Family Kabbalistic Tradition · Relationship Guidance</span>
+        <h1>Relationships & Marriage<br><span class="gold">Through Kabbalah</span></h1>
+        <p>Drawing on Kabbalistic knowledge passed down through generations of the Cohen family, we explore relationship dynamics, compatibility and the deeper patterns that shape love, commitment and marriage. Every situation receives individual consideration.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#free-reading">Request Your Free Reading <span class="arrow">↗</span></a>
+          <a class="btn btn-outline" href="#approach">Discover Our Approach</a>
+        </div>
+        <div class="micro">A family tradition passed down through generations. An individual approach to every relationship.</div>
       </div>
-      <ul class="cards">
-        <li class="card">
-          <span class="num" aria-hidden="true">I</span>
-          <h3>Long Term Horizon</h3>
-          <p>Described within this tradition across a 77 year span structured in eleven cycles of seven years.</p>
-        </li>
-        <li class="card">
-          <span class="num" aria-hidden="true">II</span>
-          <h3>Targeted Methodology</h3>
-          <p>Dedicated frameworks aimed at passion, attachment, and responsibility within the relationship.</p>
-        </li>
-        <li class="card">
-          <span class="num" aria-hidden="true">III</span>
-          <h3>Evaluation of Each Case</h3>
-          <p>Effectiveness depends on the real dynamics of the relationship, readiness, and alignment.</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="alt" id="process" aria-labelledby="process-title">
-    <div class="wrap">
-      <div class="intro">
-        <h2 id="process-title">Inside the Binding Process</h2>
-        <p class="lead">Within this tradition, the binding process is regarded as sacred work, initiated by one partner, to support reunion, progress toward marriage, or the strengthening of an existing marriage. Marriage is seen as a first step in spiritual growth: learning to move beyond individual ego toward a shared life.</p>
+      <div class="hero-art" aria-hidden="true">
+        <div class="seal">
+          <svg viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="210" cy="196" r="166" stroke="#C9AD72" stroke-opacity=".42"/>
+            <circle cx="210" cy="196" r="145" stroke="#C9AD72" stroke-opacity=".22" stroke-dasharray="2 8"/>
+            <path d="M210 36V356M50 196H370M97 83L323 309M323 83L97 309" stroke="#C9AD72" stroke-opacity=".28"/>
+            <path d="M210 67L322 132V260L210 325L98 260V132L210 67Z" stroke="#D7BD83" stroke-opacity=".8" stroke-width="1.2"/>
+            <path d="M210 67L210 325M98 132L322 260M322 132L98 260" stroke="#D7BD83" stroke-opacity=".58"/>
+            <circle cx="210" cy="67" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="98" cy="132" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="322" cy="132" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="154" cy="196" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="266" cy="196" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="210" cy="260" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="210" cy="325" r="8" fill="#171914" stroke="#D7BD83"/>
+            <circle cx="210" cy="196" r="18" fill="#171914" stroke="#D7BD83" stroke-width="1.2"/>
+            <path d="M202 196H218M210 188V204" stroke="#D7BD83" stroke-width="1"/>
+          </svg>
+          <div class="seal-caption">A considered path · An individual reading</div>
+        </div>
       </div>
-      <ul class="cards">
-        <li class="card"><h3>Ritual Stage</h3><p>Kabbalistic remedies and a ritual stage of three weeks.</p></li>
-        <li class="card"><h3>Ongoing Guidance</h3><p>Readings and personal support to help you navigate changes during the process.</p></li>
-        <li class="card"><h3>Personal Growth</h3><p>Attention to old patterns, communication and emotional stability, which spiritual work does not replace.</p></li>
-      </ul>
     </div>
   </section>
 
-  <section id="compatibility" aria-labelledby="compatibility-title">
-    <div class="wrap">
-      <div class="intro">
-        <h2 id="compatibility-title">Compatibility Comes First</h2>
-        <p class="lead">Kabbalah looks beyond attraction. A compatibility reading studies factors present from birth, including date of birth, given names and maternal lineage, to explore how well two people can communicate and grow together.</p>
+  <section id="family-heritage" class="dark-section">
+    <div class="wrap two-col">
+      <div>
+        <span class="eyebrow">Our family heritage</span>
+        <h2>A lineage rooted in tradition. <span class="gold">A knowledge passed through generations.</span></h2>
       </div>
-      <ul class="cards four">
-        <li class="card"><h3>High</h3><p>Intuitive understanding, open communication, and shared values that support lasting growth.</p></li>
-        <li class="card"><h3>Medium</h3><p>A meaningful connection that needs conscious effort and commitment to stay balanced.</p></li>
-        <li class="card"><h3>Low</h3><p>Frequent misunderstandings and conflict that pose serious challenges to long term happiness.</p></li>
-        <li class="card"><h3>None</h3><p>Little shared ground. In this case the tradition advises reconsidering the relationship, not forcing it.</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="alt" id="reunion" aria-labelledby="reunion-title">
-    <div class="wrap">
-      <div class="intro">
-        <h2 id="reunion-title">Separation and Reunion</h2>
-        <p class="lead">A breakup can feel like losing part of yourself. Kabbalah describes it as a fracture in the bond between two people. Not every separation is the same, and a reading aims to understand which kind you are facing.</p>
+      <div>
+        <p>The Cohen family belongs to the Kohanim, the Jewish priestly lineage traditionally traced back to Aaron, the brother of Moses and the first High Priest of Israel.</p>
+        <p>Alongside this family heritage, Kabbalistic knowledge and spiritual teachings have been preserved and passed down from one generation to the next. Today, this inherited tradition informs our work with relationships and marriage.</p>
+        <p>We draw on this knowledge to explore compatibility, emotional and relational patterns, and the deeper dynamics that can influence a couple's connection. Each inquiry is considered individually, with care and clear expectations.</p>
       </div>
-      <ul class="bounds">
-        <li><h3>When Repair May Be Explored</h3><p>External pressures, misunderstandings or emotional instability caused the break, and the reading indicates compatibility and a remaining connection.</p></li>
-        <li><h3>When Reunion Is Not Advised</h3><p>The reading points to fundamental incompatibility or no remaining connection. Forcing a return may only repeat the pain.</p></li>
-        <li><h3>The Role of Personal Growth</h3><p>Restoring contact is only part of the picture. Addressing old patterns, unresolved emotions and communication habits helps avoid repeating the past.</p></li>
-      </ul>
     </div>
   </section>
 
-  <section id="boundaries" aria-labelledby="boundaries-title">
+  <div class="trust-strip">
+    <div class="wrap trust-items">
+      <div class="trust-item"><strong>Individual Assessment</strong>No one-size-fits-all recommendation</div>
+      <div class="trust-item"><strong>Generational Tradition</strong>Kabbalistic knowledge passed down in the Cohen family</div>
+      <div class="trust-item"><strong>Clear Expectations</strong>No guaranteed outcomes or pressure to proceed</div>
+    </div>
+  </div>
+
+  <section id="services">
     <div class="wrap">
-      <div class="intro">
-        <h2 id="boundaries-title">When This Approach Fits, With Clear Boundaries</h2>
-        <p class="lead">A structured approach works best when there is a genuine foundation or clear intent toward commitment, reunion, or strengthening an existing marriage, and when you want an honest assessment rather than generic advice.</p>
+      <div class="section-head">
+        <span class="eyebrow">Areas of guidance</span>
+        <h2>Different relationship challenges. <span class="gold">Individual consideration.</span></h2>
+        <p>Our Kabbalistic relationship guidance addresses several stages and challenges in a couple's life. The first reading helps determine which direction, if any, may be appropriate.</p>
       </div>
-      <ul class="bounds">
-        <li>
-          <h3>Realistic Expectations</h3>
-          <p>Spiritual and energetic work supports alignment and commitment; it cannot replace communication, mutual effort, or override an individual's free will.</p>
-        </li>
-        <li>
-          <h3>No False Guarantees</h3>
-          <p>Results vary from case to case. No ethical practitioner can promise a predetermined outcome before reviewing the specific situation.</p>
-        </li>
-        <li>
-          <h3>Tradition, Not Proof</h3>
-          <p>Descriptions such as a 77 year span or a permanent bond express the tradition's beliefs. They are not scientifically established or guaranteed.</p>
-        </li>
-        <li>
-          <h3>Assessment First</h3>
-          <p>The free reading is designed to evaluate whether this path is appropriate or whether another course of action makes more sense.</p>
-        </li>
-      </ul>
-      <p class="note">This service is not a substitute for couples counselling, mental health care, medical care or legal advice. If a breakup is affecting your health or daily life, speak with a qualified professional. If you feel unsafe or are in immediate danger, contact local emergency services first.</p>
-    </div>
-  </section>
-
-  <section class="alt" id="how" aria-labelledby="how-title">
-    <div class="wrap">
-      <h2 id="how-title">Three Clear Steps to Begin</h2>
-      <ol class="steps">
-        <li>
-          <h3>Submit Your Details</h3>
-          <p>Share your name, WhatsApp or email, and a brief note on your situation.</p>
-        </li>
-        <li>
-          <h3>Receive a Free Case Reading</h3>
-          <p>We review the context of your relationship and assess what is realistic and relevant.</p>
-        </li>
-        <li>
-          <h3>Decide on Next Steps</h3>
-          <p>You get a clear, direct recommendation on whether and how to proceed.</p>
-        </li>
-      </ol>
-      <h3 class="sub">What Your Free Reading Includes</h3>
-      <ul class="cards">
-        <li class="card"><h4>What Is Examined</h4><p>Your description of the situation and compatibility factors: dates of birth, given names and maternal lineage. We will ask for any details we still need.</p></li>
-        <li class="card"><h4>How You Receive It</h4><p>A member of our family follows up on the WhatsApp number or email you provide, with a direct recommendation on whether and how to proceed.</p></li>
-        <li class="card"><h4>What Happens Next</h4><p>If a process is suitable, we explain the steps and the guidance that accompanies it. Cost and terms are presented and agreed before any commitment.</p></li>
-      </ul>
-      <a class="btn" href="#reading" data-cta="process">Request Your Free Reading</a>
-    </div>
-  </section>
-
-  <section id="about" aria-labelledby="about-title">
-    <div class="wrap">
-      <div class="intro">
-        <h2 id="about-title">Who Reads Your Case</h2>
-        <p class="lead">Behind this page is a family practice. Your request is a starting point for a personal conversation about your situation.</p>
+      <div class="cards">
+        <article class="card"><div class="card-num">01 / Restoration</div><h3>Love Return & Relationship Restoration</h3><p>For those facing separation, distance or a breakdown in communication who want to explore the possibility of rebuilding a connection.</p></article>
+        <article class="card"><div class="card-num">02 / Commitment</div><h3>Strengthening Commitment</h3><p>For couples seeking greater stability, clarity and a stronger foundation for a lasting relationship.</p></article>
+        <article class="card"><div class="card-num">03 / Marriage</div><h3>Marital Harmony</h3><p>For married couples looking to address recurring tensions, improve their connection and work toward greater harmony.</p></article>
+        <article class="card"><div class="card-num">04 / Compatibility</div><h3>Kabbalistic Compatibility</h3><p>For those who want to explore the deeper dynamics between two people before making important relationship decisions.</p></article>
       </div>
-      <ul class="cards">
-        <li class="card"><h4>Our Background</h4><p>A family of Practical Kabbalah practitioners with decades of experience, focused on relationships and personal growth.</p></li>
-        <li class="card"><h4>How We Work</h4><p>We begin with a reading, then recommend a path. Where a process goes ahead, we provide ongoing readings and personal guidance.</p></li>
-        <li class="card"><h4>Direct Contact</h4><p>A member of our family contacts you to discuss your needs. Bring your questions about the process, consent, cost and expectations.</p></li>
-      </ul>
-      <h3 class="sub">How a Case Is Examined</h3>
-      <p class="outline-note">An illustrative outline, not a client story.</p>
-      <ol class="bounds">
-        <li><h4>The Situation</h4><p>For example: a couple has separated after repeated misunderstandings, and one partner asks whether repair is realistic.</p></li>
-        <li><h4>Compatibility</h4><p>Birth details, names and maternal lineage are studied to assess how well the two can communicate and grow together.</p></li>
-        <li><h4>Cause and Connection</h4><p>The reading looks at what led to the break and whether a connection appears to remain.</p></li>
-        <li><h4>Recommendation</h4><p>The answer may be to explore a process, to work on communication and personal growth first, or not to pursue reunion.</p></li>
-      </ol>
     </div>
   </section>
 
-  <section class="alt" id="faq" aria-labelledby="faq-title">
+  <section id="approach">
+    <div class="wrap two-col">
+      <div>
+        <span class="eyebrow">Beyond a simple promise</span>
+        <h2>A relationship deserves more than a <span class="gold">quick answer.</span></h2>
+      </div>
+      <div>
+        <p>When a relationship feels uncertain, it is natural to search for clarity. You may be hoping to deepen commitment, restore a connection after separation, or understand why a relationship keeps reaching the same difficult point.</p>
+        <p>Our approach begins by looking at the relationship as a whole. Within our family's Kabbalistic tradition, the reading considers compatibility, each person's inner structure, and the nature of the connection between them before any further process is discussed.</p>
+        <div class="side-note">The first step is not a promise. It is an honest assessment of whether there is a meaningful path to explore.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark-section" id="reading">
     <div class="wrap">
-      <div class="intro">
-        <h2 id="faq-title">Frequently Asked Questions</h2>
-        <p class="lead">Short, direct answers before you get in touch.</p>
+      <div class="section-head">
+        <span class="eyebrow">The three-part reading</span>
+        <h2>Understand the relationship <span class="gold">before taking a step.</span></h2>
+        <p>The initial reading is organized around three areas. Together, they provide a framework for considering the relationship and whether further guidance may be appropriate.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-num">01 / Compatibility</div>
+          <h3>How do your structures meet?</h3>
+          <p>The reading considers details such as names, dates of birth and maternal lineage within the Kabbalistic framework, looking at the potential for communication, understanding and shared development.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">02 / Relationship Structure</div>
+          <h3>What shapes each person?</h3>
+          <p>We examine the inner patterns and relationship dynamics that may influence emotional expression, attachment, conflict, intimacy and the ability to build stability.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">03 / Connection</div>
+          <h3>What is happening between you?</h3>
+          <p>The reading explores the present state of the connection, the circumstances surrounding the relationship, and whether there appears to be a constructive direction to consider.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two-col">
+      <div>
+        <span class="eyebrow">The Cohen family tradition</span>
+        <h2>A family tradition. An individual approach.</h2>
+        <p>Our work is rooted in a family tradition of Kabbalistic knowledge and teachings passed down through generations. We bring this inherited perspective to the questions of relationships and marriage, while considering every person and situation individually.</p>
+      </div>
+      <div class="approach-grid">
+        <article class="approach"><h3>Personal context</h3><p>Your situation is considered individually, including the history of the relationship and what you hope to understand or change.</p></article>
+        <article class="approach"><h3>Careful evaluation</h3><p>A recommendation is made only after the initial review. Some situations may not be suitable for further spiritual work.</p></article>
+        <article class="approach"><h3>Direct conversation</h3><p>A personal phone conversation gives you the opportunity to explain the situation and ask questions before a reading proceeds.</p></article>
+        <article class="approach"><h3>Transparent terms</h3><p>If a further process is considered appropriate, its scope, cost and expectations are explained before you decide.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <div class="quote-band">
+    <div class="wrap">
+      <blockquote>“The purpose of an assessment is not to tell you what you want to hear. It is to help you understand what may be worth pursuing.”</blockquote>
+      <p>The Cohen Family · Kabbalistic Relationship Guidance</p>
+    </div>
+  </div>
+
+  <section id="process" class="dark-section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">A clear beginning</span>
+        <h2>How the process <span class="gold">works.</span></h2>
+        <p>There is no obligation to purchase a service. You receive an initial assessment and decide for yourself whether you want to take another step.</p>
+      </div>
+      <div class="steps">
+        <article class="step"><div class="num">01</div><h3>Share your situation</h3><p>Complete the short form below with your contact details and a brief description of what is happening in your relationship.</p></article>
+        <article class="step"><div class="num">02</div><h3>Have a personal conversation</h3><p>A member of the practice will contact you to understand your circumstances, answer initial questions and explain what information is needed for the reading.</p></article>
+        <article class="step"><div class="num">03</div><h3>Receive an assessment</h3><p>The reading considers compatibility, relationship structure and the connection. You receive a direct recommendation about whether and how to proceed.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Honesty matters</span>
+        <h2>When is this approach <span class="gold">appropriate?</span></h2>
+        <p>A responsible process begins by recognizing that not every relationship has the same needs, and not every situation should lead to a spiritual intervention.</p>
+      </div>
+      <div class="fit-grid">
+        <article class="fit"><h3>It may be worth exploring when</h3><p>You want to understand compatibility, deepen an existing commitment, explore the possibility of repairing a relationship, or receive a considered perspective before deciding what to do next.</p></article>
+        <article class="fit"><h3>It may not be appropriate when</h3><p>You are seeking a guaranteed result, want to override another person's choices, or are in a situation involving coercion, abuse or immediate danger. Safety and appropriate professional support come first.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark-section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Questions & answers</span>
+        <h2>Before you <span class="gold">reach out.</span></h2>
       </div>
       <div class="faq">
-        <details><summary>What is love binding in Kabbalah?</summary><p>A spiritual process within Practical Kabbalah intended to strengthen the emotional and energetic connection between two partners and support long term commitment.</p></details>
-        <details><summary>Can it bring my former partner back?</summary><p>No one can promise that. A reading first examines whether compatibility and a connection appear to remain, and whether any further step is appropriate.</p></details>
-        <details><summary>How is it different from a return love process?</summary><p>In this tradition, a return love process aims to reawaken attraction and reopen communication, while binding aims to deepen and stabilise commitment.</p></details>
-        <details><summary>How long does it take?</summary><p>The ritual stage spans three weeks. What follows differs from case to case, so we do not set a date for results.</p></details>
-        <details><summary>Can every relationship be repaired?</summary><p>No. Where there is fundamental incompatibility or no remaining connection, reunion is not advised.</p></details>
-        <details><summary>How do I start?</summary><p>Send the <a href="#reading">free reading request</a>. We will review your situation and explain what we recommend.</p></details>
+        <details><summary>What role does Kabbalah play in your relationship guidance?</summary><p>Our approach draws on Kabbalistic teachings and knowledge preserved and passed down within the Cohen family. These teachings provide a framework for exploring compatibility, relationship dynamics and possible paths toward greater connection. Where a specific spiritual process is considered, its nature and limitations are explained in advance. No particular outcome is guaranteed.</p></details>
+        <details><summary>Can you guarantee that my partner will return?</summary><p>No. No specific result can be guaranteed, and another person's free will cannot be overridden. The reading is intended to assess the situation and offer an honest recommendation.</p></details>
+        <details><summary>Is the initial reading really free?</summary><p>Yes. The initial reading and conversation are free of charge and do not obligate you to purchase any service. If a paid process is recommended, its cost and terms are explained before you make a decision.</p></details>
+        <details><summary>What information is needed?</summary><p>To begin, share your name, a way to contact you and a short description of the situation. During the personal conversation, we can explain whether additional details, such as names and dates of birth, are needed for the reading.</p></details>
+        <details><summary>How long does the process take?</summary><p>The timing depends on the individual circumstances and on whether a further process is considered appropriate. Timing and expectations are discussed before any paid work begins.</p></details>
+        <details><summary>Do I need to be in Israel?</summary><p>No. Initial conversations and guidance can be arranged remotely. You can submit your details from wherever you are located.</p></details>
+        <details><summary>What if the reading suggests that we are not compatible?</summary><p>We will communicate that recommendation directly. The purpose of the assessment is to help you consider a suitable path, not to encourage a process when the reading does not support it.</p></details>
       </div>
     </div>
   </section>
 
-  <section id="reading" aria-labelledby="reading-title">
-    <div class="wrap form-grid">
-      <div>
-        <p class="eyebrow">Free of charge</p>
-        <h2 id="reading-title">Get a Free Reading &amp; Case Assessment</h2>
-        <p class="lead">Fill in your details below. We will review your inquiry and follow up directly with clear, practical feedback.</p>
+  <section class="form-section" id="free-reading">
+    <div class="wrap form-layout">
+      <div class="form-intro">
+        <span class="eyebrow">Your first step</span>
+        <h2>Begin with a <span class="gold">free reading.</span></h2>
+        <p>Tell us a little about your situation. A member of the practice will review your inquiry and contact you to discuss the next step.</p>
+        <p>You can also email us directly at <a class="contact-email" href="mailto:Alli.kabbalah@gmail.com">Alli.kabbalah@gmail.com</a>.</p>
+        <ul class="form-points">
+          <li>Free initial reading and conversation</li>
+          <li>No obligation to continue</li>
+          <li>Individual review of every inquiry</li>
+          <li>Clear explanation of any recommended next steps</li>
+        </ul>
       </div>
-
-      <div>
-        <div class="panel">
-          <noscript><p class="status">Please enable JavaScript to send this form.</p></noscript>
-          <form id="lead-form" action="https://formspree.io/f/xppdeper" method="post" novalidate>
-            <div class="field">
-              <label for="name">Full Name</label>
-              <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="name-error">
-              <p class="error" id="name-error" aria-live="polite"></p>
-            </div>
-            <p class="field hint" id="contact-hint">Provide a WhatsApp number or an email address. At least one is required.</p>
-            <div class="field">
-              <label for="whatsapp">WhatsApp Number <span class="hint">(with country code)</span></label>
-              <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" maxlength="25" placeholder="+972 50 000 0000" aria-describedby="contact-hint whatsapp-error">
-              <p class="error" id="whatsapp-error" aria-live="polite"></p>
-            </div>
-            <div class="field">
-              <label for="email">Email Address</label>
-              <input id="email" name="email" type="email" autocomplete="email" maxlength="150" aria-describedby="contact-hint email-error">
-              <p class="error" id="email-error" aria-live="polite"></p>
-            </div>
-            <div class="field">
-              <label for="situation">Brief Description of Your Situation <span class="hint">(optional)</span></label>
-              <textarea id="situation" name="situation" maxlength="1500"></textarea>
-            </div>
-            <div class="hp" aria-hidden="true">
-              <label for="_gotcha">Leave this field empty</label>
-              <input id="_gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
-            </div>
-            <p class="status error" id="form-error" role="alert"></p>
-            <button class="btn" type="submit" id="submit">Get My Free Reading</button>
-            <p class="fine">By submitting, you confirm that you are 18 or older and agree to be contacted about your request using the details you provide. See our <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</p>
-          </form>
-
-          <div class="success" id="success" tabindex="-1" hidden>
-            <h3 id="success-title">Your request has been received</h3>
-            <p id="success-text">It will be reviewed individually, and we will follow up using the contact details below.</p>
-            <dl id="summary"></dl>
+      <form id="leadForm" action="https://formspree.io/f/xppdeper" method="POST">
+        <input type="hidden" name="_subject" value="New Free Kabbalah Reading Request">
+        <div class="honeypot" aria-hidden="true"><label>Leave this field empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+        <div class="field">
+          <label for="fullName">Full name *</label>
+          <input id="fullName" name="name" type="text" autocomplete="name" placeholder="Your full name" required>
+        </div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="whatsapp">WhatsApp number</label>
+            <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="+1 555 000 0000">
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
           </div>
         </div>
-        <p class="fine">Confidential consultation. See <a href="#boundaries">what a reading can and cannot do</a>.</p>
-      </div>
+        <p class="form-help">Please provide at least one contact method. Include your country code for WhatsApp.</p>
+        <div class="field-grid">
+          <div class="field">
+            <label for="relationship">Your relationship situation</label>
+            <select id="relationship" name="relationship_situation">
+              <option value="">Select one</option>
+              <option>We are together, but commitment is uncertain</option>
+              <option>We are separated or recently broke up</option>
+              <option>I want to restore communication</option>
+              <option>I want to strengthen my marriage</option>
+              <option>I want to understand our compatibility</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="goal">What are you hoping for?</label>
+            <select id="goal" name="main_goal">
+              <option value="">Select one</option>
+              <option>Lasting commitment</option>
+              <option>Marriage</option>
+              <option>Relationship restoration</option>
+              <option>Emotional connection</option>
+              <option>Clarity and guidance</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Briefly describe your situation</label>
+          <textarea id="message" name="message" placeholder="Share only what you feel comfortable sharing at this stage."></textarea>
+        </div>
+        <label class="checkline"><input type="checkbox" id="adultConsent" required><span>I confirm that I am 18 or older and agree to be contacted about this inquiry. I have read the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+        <button class="btn" id="submitBtn" type="submit">Request My Free Reading <span class="arrow">↗</span></button>
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        <p class="form-help" style="margin:16px 0 0">Your information is used to respond to your inquiry. Please do not include highly sensitive personal or financial information.</p>
+      </form>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <a class="brand" href="#top">Practical Kabbalah Guidance</a>
-    <p>Inquiries are treated as confidential. Readings offer spiritual assessment and guidance only. No specific result is guaranteed, and no process overrides another person's free will.</p>
-    <p><a href="privacy.html">Privacy Policy</a></p>
-    <p>&copy; 2026 Practical Kabbalah Guidance</p>
+    <div class="footer-row">
+      <a class="brand" href="#"><span class="brand-mark"><span></span></span> Cohen Family</a>
+      <div class="footer-links"><a href="#approach">Our Approach</a><a href="#faq">FAQ</a><a href="mailto:Alli.kabbalah@gmail.com">Email</a><a href="privacy.html">Privacy Policy</a></div>
+      <span>© <span id="year"></span> Cohen Family</span>
+    </div>
+    <p class="disclaimer">Readings provide spiritual assessment and guidance only. They are not scientific, medical, psychological or legal advice, and no specific outcome is promised. Spiritual work does not replace communication, mutual consent or appropriate professional support. Another person's free will and personal choices must be respected.</p>
   </div>
 </footer>
 
 <script>
-(() => {
-  "use strict";
-
-  const CONFIG = {
-    endpoint: "https://formspree.io/f/xppdeper",
-    timeoutMs: 15000
-  };
-
-  // Analytics hook. Never pass personal details into events.
-  function track(event, data = {}) {
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ event, ...data });
-    document.dispatchEvent(new CustomEvent("pkg:track", { detail: { event, ...data } }));
-  }
-
-  // Keep anchor targets clear of the sticky header at every width.
-  const header = document.querySelector("header");
-  new ResizeObserver(() => document.documentElement.style.setProperty("--offset", header.offsetHeight + "px")).observe(header);
-
-  const form = document.getElementById("lead-form");
-  const button = document.getElementById("submit");
-  const formError = document.getElementById("form-error");
-  const success = document.getElementById("success");
-
-  const rules = {
-    name: v => v.length >= 2 ? "" : "Please enter your full name.",
-    whatsapp: v => !v ? (form.elements.email.value.trim() ? "" : "Please enter a WhatsApp number or an email address.") : /^\+?[\d\s().\-]+$/.test(v) && /^\d{7,15}$/.test(v.replace(/\D/g, ""))
-      ? "" : "Please enter a valid number, including the country code.",
-    email: v => !v || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? "" : "Please enter a valid email address."
-  };
-
-  function validate(id) {
-    const field = form.elements[id];
-    const message = rules[id](field.value.trim());
-    field.setAttribute("aria-invalid", String(Boolean(message)));
-    document.getElementById(id + "-error").textContent = message;
-    return !message;
-  }
-
-  Object.keys(rules).forEach(id => {
-    const field = form.elements[id];
-    field.addEventListener("blur", () => { if (field.value) validate(id); });
-    field.addEventListener("input", () => {
-      if (field.getAttribute("aria-invalid") === "true") validate(id);
-      if (id === "email" && form.elements.whatsapp.getAttribute("aria-invalid") === "true") validate("whatsapp");
-    });
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(open));
   });
+  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+  }));
+  document.getElementById('year').textContent = new Date().getFullYear();
 
-  document.querySelectorAll("[data-cta]").forEach(link =>
-    link.addEventListener("click", () => track("cta_click", { location: link.dataset.cta })));
-
-  // A previous sending error no longer applies once the visitor edits the form.
-  form.addEventListener("input", () => { formError.textContent = ""; });
-
-  form.addEventListener("focusin", () => track("form_start"), { once: true });
-
-  async function send(payload) {
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), CONFIG.timeoutMs);
-    try {
-      const response = await fetch(CONFIG.endpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(payload),
-        signal: controller.signal
-      });
-      if (!response.ok) {
-        const body = await response.json().catch(() => ({}));
-        const detail = body.error || (body.errors || []).map(x => x.message).join("; ");
-        console.error("Form endpoint rejected the request:", response.status, detail);
-        throw Object.assign(new Error(detail || "Request failed"), { status: response.status });
-      }
-    } finally {
-      clearTimeout(timer);
-    }
-  }
-
-  function showSuccess(payload) {
-    const labels = { name: "Name", whatsapp: "WhatsApp", email: "Email", situation: "Your situation" };
-    const list = document.getElementById("summary");
-    Object.entries(labels).forEach(([key, label]) => {
-      if (!payload[key]) return;
-      const row = document.createElement("div");
-      const dt = document.createElement("dt");
-      const dd = document.createElement("dd");
-      dt.textContent = label;
-      dd.textContent = payload[key];
-      row.append(dt, dd);
-      list.append(row);
-    });
-    form.hidden = true;
-    success.hidden = false;
-    success.focus({ preventScroll: true });
-    success.scrollIntoView({ block: "center" });
-  }
-
-  form.addEventListener("submit", async e => {
-    e.preventDefault();
-    if (button.disabled) return;
-    formError.textContent = "";
-    const invalid = Object.keys(rules).filter(id => !validate(id));
-    if (invalid.length) {
-      form.elements[invalid[0]].focus();
-      track("form_invalid", { fields: invalid.join(",") });
+  const form = document.getElementById('leadForm');
+  const statusBox = document.getElementById('formStatus');
+  const submitBtn = document.getElementById('submitBtn');
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    statusBox.className = 'form-status';
+    statusBox.textContent = '';
+    const whatsapp = document.getElementById('whatsapp').value.trim();
+    const email = document.getElementById('email').value.trim();
+    if (!whatsapp && !email) {
+      statusBox.textContent = 'Please enter a WhatsApp number or an email address so we can contact you.';
+      statusBox.classList.add('show', 'error');
+      (!whatsapp ? document.getElementById('whatsapp') : document.getElementById('email')).focus();
       return;
     }
-    const payload = Object.fromEntries(new FormData(form));
-    if (payload._gotcha) return; // spam trap
-    // Omit empty fields: a blank email would fail Formspree validation.
-    Object.keys(payload).forEach(k => {
-      payload[k] = payload[k].trim();
-      if (!payload[k]) delete payload[k];
-    });
-
-    button.disabled = true;
-    button.textContent = "Sending...";
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending your request…';
     try {
-      await send({ ...payload, _subject: "New free reading request" });
-      track("lead_submitted");
-      showSuccess(payload);
-    } catch (err) {
-      console.error(err);
-      formError.textContent = err.status
-        ? "Your request could not be sent. Please try again later. (Error code " + err.status + ")"
-        : "Your request could not be sent. Please check your connection and try again.";
-      track("form_error");
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (response.ok) {
+        form.reset();
+        statusBox.textContent = 'Thank you. Your request has been received. We will review it and contact you using the details you provided.';
+        statusBox.classList.add('show');
+      } else {
+        let message = 'We could not submit your request. Please try again in a moment.';
+        try {
+          const data = await response.json();
+          if (data && data.errors) message = data.errors.map(error => error.message).join(' ');
+        } catch (_) {}
+        statusBox.textContent = message;
+        statusBox.classList.add('show', 'error');
+      }
+    } catch (_) {
+      statusBox.textContent = 'A connection issue prevented submission. Please check your connection and try again.';
+      statusBox.classList.add('show', 'error');
     } finally {
-      button.disabled = false;
-      button.textContent = "Get My Free Reading";
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = 'Request My Free Reading <span class="arrow">↗</span>';
     }
   });
-})();
 </script>
+<a class="floating-whatsapp" href="https://wa.me/972552627612" target="_blank" rel="noopener noreferrer" aria-label="Contact Cohen Family on WhatsApp" title="Chat with us on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.02 3.2A12.62 12.62 0 0 0 5.16 22.25L3.4 28.7l6.6-1.73A12.64 12.64 0 1 0 16.02 3.2Zm0 22.98c-1.92 0-3.8-.52-5.43-1.5l-.39-.23-3.92 1.03 1.05-3.82-.25-.4a10.32 10.32 0 1 1 8.94 4.92Zm5.67-7.73c-.31-.16-1.85-.91-2.14-1.02-.29-.1-.5-.16-.71.16-.21.31-.81 1.02-.99 1.23-.18.21-.37.24-.68.08-.31-.16-1.32-.49-2.51-1.55-.93-.83-1.56-1.85-1.74-2.16-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.7-.97-2.33-.26-.61-.52-.53-.71-.54h-.6c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.61s1.13 3.03 1.29 3.24c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.51 1.8.65.76.24 1.45.21 2 .13.61-.09 1.85-.76 2.11-1.49.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.37Z"/></svg>
+</a>
 </body>
 </html>
