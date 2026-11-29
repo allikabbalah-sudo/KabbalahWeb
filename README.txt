@@ -1,21 +1,27 @@
-COHEN FAMILY WEBSITE - STATIC VERCEL PACKAGE
+COHEN FAMILY WEBSITE - UPDATED INDEX + COOKIE CONSENT
 
-IMPORTANT: This package is a plain HTML static website.
+Upload the CONTENTS of this folder to the root of the GitHub repository.
+Do not upload the outer folder or the ZIP itself.
 
-Files at repository root:
+Files:
 - index.html
 - privacy.html
+- package.json
+- build.js
 - vercel.json
-- public/ (three image assets)
+- public/ (image assets)
 
-Do not add a package.json or a build script. No build step is needed.
-
-Vercel Project Settings > Build and Deployment:
+Vercel settings:
 - Framework Preset: Other
 - Root Directory: ./
-- Build Command: Override enabled, leave the field EMPTY (no command)
-- Output Directory: Override enabled, set to .
-- Install Command: Override enabled, leave the field EMPTY (no command)
+- Build Command: npm run build
+- Output Directory: dist
 
-Then push these files to the ROOT of the GitHub repository connected to the existing Vercel project and redeploy Production.
-Do not upload the ZIP itself into GitHub. Extract it first and upload the CONTENTS.
+Google Tag Manager:
+- Container ID: GTM-5BJ6KJS8
+- GTM is inserted only after the visitor grants Analytics and/or Advertising consent.
+- In GTM, configure Analytics tags to require analytics_storage.
+- Configure Google Ads tags to require ad_storage, ad_user_data, and ad_personalization as applicable.
+- Test with Tag Assistant before running ads.
+
+The cookie banner is a basic custom consent interface with Google Consent Mode v2 signals and Global Privacy Control handling. It is not a certified IAB CMP and is not a substitute for legal review or a complete state-specific privacy compliance program.

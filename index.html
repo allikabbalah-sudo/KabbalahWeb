@@ -1,16 +1,10 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5BJ6KJS8"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#11120f">
-  <meta name="description" content="The Cohen Family offers Kabbalistic guidance for relationships and marriage, grounded in a family tradition passed down through generations. Begin with a free individual reading.">
+  <meta name="description" content="Cohen Family offers Kabbalistic guidance for relationships and marriage, grounded in a family tradition passed down through generations. Begin with a free individual reading.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="The Cohen Family | Kabbalistic Guidance for Relationships & Marriage">
   <meta property="og:description" content="A family Kabbalistic tradition passed down through generations, applied to understanding relationships, marriage and personal connection.">
@@ -202,13 +196,36 @@
       .whatsapp-float { right: 16px; bottom: 16px; min-height: 54px; padding: 0 16px; font-size: 13px; }
     }
 
+
+    /* Cookie consent interface */
+    .cookie-banner { position: fixed; z-index: 2000; left: 22px; bottom: 22px; width: min(470px, calc(100vw - 32px)); padding: 25px; background: #20221b; border: 1px solid rgba(201,173,114,.55); box-shadow: 0 18px 60px rgba(0,0,0,.55); color: var(--ink); display: none; }
+    .cookie-banner.is-visible { display: block; }
+    .cookie-banner h2 { font-size: 25px; margin: 0 0 10px; }
+    .cookie-banner p { font-size: 13px; line-height: 1.65; margin: 0 0 17px; }
+    .cookie-actions { display: flex; flex-wrap: wrap; gap: 9px; }
+    .cookie-actions button, .cookie-save { min-height: 42px; padding: 0 15px; border: 1px solid var(--gold); background: var(--gold); color: #171710; font: 700 11px var(--sans); letter-spacing: .06em; cursor: pointer; }
+    .cookie-actions .secondary, .cookie-save.secondary { background: transparent; color: var(--ink); border-color: rgba(243,240,231,.3); }
+    .cookie-actions button:hover, .cookie-save:hover { border-color: var(--gold2); background: var(--gold2); color: #171710; }
+    .cookie-prefs { display: none; margin-top: 18px; padding-top: 15px; border-top: 1px solid var(--line); }
+    .cookie-prefs.is-open { display: block; }
+    .cookie-pref { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .cookie-pref strong { display: block; color: var(--ink); font-size: 13px; }
+    .cookie-pref small { display: block; color: var(--muted); font-size: 11px; line-height: 1.5; margin-top: 3px; }
+    .cookie-pref input { width: 19px; min-height: 19px; margin: 3px 0 0; accent-color: var(--gold); flex: 0 0 auto; }
+    .cookie-pref input:disabled { opacity: .6; }
+    .cookie-links { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 15px; font-size: 11px; }
+    .cookie-links a, .cookie-links button { color: var(--gold2); text-decoration: underline; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; }
+    .cookie-save { margin-top: 14px; width: 100%; }
+    .privacy-choice-link { cursor: pointer; }
+    @media (max-width: 700px) { .cookie-banner { left: 10px; bottom: 10px; width: calc(100vw - 20px); padding: 20px; max-height: 82vh; overflow-y: auto; } .cookie-actions button { flex: 1 1 42%; } }
+
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *,*:before,*:after { transition: none !important; } }
   </style>
 </head>
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#" aria-label="The Cohen Family home"><span class="brand-mark"><span></span></span> The Cohen Family</a>
+    <a class="brand" href="#" aria-label="Cohen Family home"><span class="brand-mark"><span></span></span> The Cohen Family</a>
     <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
     <nav class="nav-links" id="navLinks" aria-label="Main navigation">
       <a href="#family-heritage">Our Family</a>
@@ -508,12 +525,30 @@
   <div class="wrap">
     <div class="footer-row">
       <a class="brand" href="#"><span class="brand-mark"><span></span></span> The Cohen Family</a>
-      <div class="footer-links"><a href="#approach">Our Approach</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy Policy</a></div>
-      <span>© <span id="year"></span>The Cohen Family</span>
+      <div class="footer-links"><a href="#approach">Our Approach</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy Policy</a><button class="privacy-choice-link" type="button" data-open-cookie-settings>Cookie Settings</button></div>
+      <span>© <span id="year"></span> The Cohen Family</span>
     </div>
     <p class="disclaimer">Readings provide spiritual assessment and guidance only. They are not scientific, medical, psychological or legal advice, and no specific outcome is promised. Spiritual work does not replace communication, mutual consent or appropriate professional support. Another person's free will and personal choices must be respected.</p>
   </div>
 </footer>
+
+
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-modal="false" aria-labelledby="cookieTitle" aria-describedby="cookieDescription">
+  <h2 id="cookieTitle">Your Privacy Matters</h2>
+  <p id="cookieDescription">We use essential storage to operate this website. With your permission, Google Analytics helps us understand website use and Google Ads helps measure advertising. You can accept all, reject optional cookies, or choose your preferences.</p>
+  <div class="cookie-actions" id="cookieMainActions">
+    <button type="button" id="cookieAcceptAll">Accept All</button>
+    <button type="button" class="secondary" id="cookieRejectAll">Reject All</button>
+    <button type="button" class="secondary" id="cookieCustomize">Cookie Settings</button>
+  </div>
+  <div class="cookie-prefs" id="cookiePrefs">
+    <div class="cookie-pref"><span><strong>Essential</strong><small>Required for basic site operation and saving your privacy choice. Always active.</small></span><input type="checkbox" checked disabled aria-label="Essential cookies always active"></div>
+    <div class="cookie-pref"><span><strong>Analytics</strong><small>Allows Google Analytics tags in our Google Tag Manager container to measure site usage.</small></span><input type="checkbox" id="cookieAnalytics"></div>
+    <div class="cookie-pref"><span><strong>Advertising</strong><small>Allows Google Ads measurement, advertising storage, and ad personalization where permitted.</small></span><input type="checkbox" id="cookieAdvertising"></div>
+    <button type="button" class="cookie-save" id="cookieSave">Save My Choices</button>
+  </div>
+  <div class="cookie-links"><a href="privacy.html">Privacy Policy</a><button type="button" data-open-cookie-settings>Do Not Sell or Share / Privacy Choices</button></div>
+</div>
 
 <script>
   const menuToggle = document.getElementById('menuToggle');
@@ -572,6 +607,115 @@
       submitBtn.innerHTML = 'Request My Free Reading <span class="arrow">↗</span>';
     }
   });
+</script>
+
+
+<script>
+/* Basic Google Consent Mode v2. GTM is not requested until the visitor opts in to Analytics and/or Advertising. */
+(function () {
+  const GTM_ID = 'GTM-5BJ6KJS8';
+  const KEY = 'cohen_family_cookie_consent_v1';
+  const banner = document.getElementById('cookieBanner');
+  if (!banner) return;
+  const prefs = document.getElementById('cookiePrefs');
+  const analyticsInput = document.getElementById('cookieAnalytics');
+  const adsInput = document.getElementById('cookieAdvertising');
+  const gpc = navigator.globalPrivacyControl === true;
+  let gtmLoaded = false;
+  let current = null;
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+  window.gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    functionality_storage: 'granted',
+    personalization_storage: 'denied',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  window.gtag('set', 'ads_data_redaction', true);
+  window.gtag('set', 'url_passthrough', false);
+
+  function readSaved() {
+    try { const raw = localStorage.getItem(KEY); return raw ? JSON.parse(raw) : null; }
+    catch (_) { return null; }
+  }
+  function normalized(value) {
+    return { analytics: value && value.analytics === true, advertising: !gpc && value && value.advertising === true, updatedAt: new Date().toISOString(), version: 1 };
+  }
+  function loadGTM(consent) {
+    if (gtmLoaded || (!consent.analytics && !consent.advertising)) return;
+    // Consent update is queued before the GTM script is inserted.
+    window.gtag('consent', 'update', {
+      analytics_storage: consent.analytics ? 'granted' : 'denied',
+      ad_storage: consent.advertising ? 'granted' : 'denied',
+      ad_user_data: consent.advertising ? 'granted' : 'denied',
+      ad_personalization: consent.advertising ? 'granted' : 'denied',
+      functionality_storage: 'granted',
+      security_storage: 'granted'
+    });
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    const first = document.getElementsByTagName('script')[0];
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(GTM_ID);
+    first.parentNode.insertBefore(script, first);
+    gtmLoaded = true;
+  }
+  function apply(consent, persist) {
+    current = normalized(consent);
+    if (persist) {
+      try { localStorage.setItem(KEY, JSON.stringify(current)); } catch (_) {}
+    }
+    if (gtmLoaded) {
+      window.gtag('consent', 'update', {
+        analytics_storage: current.analytics ? 'granted' : 'denied',
+        ad_storage: current.advertising ? 'granted' : 'denied',
+        ad_user_data: current.advertising ? 'granted' : 'denied',
+        ad_personalization: current.advertising ? 'granted' : 'denied'
+      });
+    } else {
+      loadGTM(current);
+    }
+    banner.classList.remove('is-visible');
+    prefs.classList.remove('is-open');
+  }
+  function showSettings() {
+    const value = current || readSaved() || { analytics: false, advertising: false };
+    analyticsInput.checked = value.analytics === true;
+    adsInput.checked = !gpc && value.advertising === true;
+    adsInput.disabled = gpc;
+    prefs.classList.add('is-open');
+    banner.classList.add('is-visible');
+    document.getElementById('cookieCustomize').setAttribute('aria-expanded', 'true');
+  }
+  document.getElementById('cookieAcceptAll').addEventListener('click', () => apply({ analytics: true, advertising: !gpc }, true));
+  document.getElementById('cookieRejectAll').addEventListener('click', () => apply({ analytics: false, advertising: false }, true));
+  document.getElementById('cookieCustomize').addEventListener('click', showSettings);
+  document.getElementById('cookieSave').addEventListener('click', () => apply({ analytics: analyticsInput.checked, advertising: adsInput.checked }, true));
+  document.querySelectorAll('[data-open-cookie-settings]').forEach(el => el.addEventListener('click', showSettings));
+  if (new URLSearchParams(window.location.search).has('privacy-settings')) showSettings();
+
+  // Start with denied consent. No Google request is made until optional consent is granted.
+  const saved = readSaved();
+  if (saved && saved.version === 1) {
+    current = normalized(saved);
+    if (gpc) current.advertising = false;
+    loadGTM(current);
+    if (gpc && saved.advertising === true) {
+      try { localStorage.setItem(KEY, JSON.stringify(current)); } catch (_) {}
+    }
+  } else {
+    banner.classList.add('is-visible');
+    if (gpc) {
+      const description = document.getElementById('cookieDescription');
+      description.textContent += ' Your browser has sent a Global Privacy Control signal, so advertising cookies and sharing for targeted advertising are disabled.';
+    }
+  }
+})();
 </script>
 
 <a class="whatsapp-float" href="https://wa.me/972552627612" target="_blank" rel="noopener noreferrer" aria-label="Chat with The Cohen Family on WhatsApp">
