@@ -5,6 +5,7 @@ A responsive static landing page ready for Vercel.
 ## Files
 - `index.html` — complete landing page, styles, responsive navigation and Formspree lead form
 - `privacy.html` — starter privacy policy page
+- `public/` — static image assets served from the site root (Kabbalistic books and Tree of Life artwork)
 - `vercel.json` — Vercel static hosting configuration
 - `package.json` — minimal project scripts
 
@@ -40,10 +41,3 @@ Before launch:
 7. Deploy.
 
 No environment variables are required for this static version.
-
-
-## Contact links
-- Floating WhatsApp button: https://wa.me/972552627612
-- Contact and privacy email: Alli.kabbalah@gmail.com
-
-The WhatsApp button opens a direct chat in a new tab. Email links open the visitor’s email application. Formspree notification delivery is managed in the Formspree account settings, separately from the public contact email displayed on the site.
