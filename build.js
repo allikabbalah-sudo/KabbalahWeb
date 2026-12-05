@@ -7,5 +7,5 @@ fs.mkdirSync(dist, { recursive: true });
 for (const file of ['index.html', 'privacy.html']) {
   fs.copyFileSync(path.join(root, file), path.join(dist, file));
 }
-fs.cpSync(path.join(root, 'public'), path.join(dist, 'public'), { recursive: true });
+fs.cpSync(path.join(root, 'public'), dist, { recursive: true });
 console.log('Static site built successfully into dist/');
