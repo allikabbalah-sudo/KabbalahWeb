@@ -1,4 +1,4 @@
-COHEN FAMILY WEBSITE - UPDATED INDEX + COOKIE CONSENT
+Noah FAMILY WEBSITE - UPDATED INDEX + COOKIE CONSENT
 
 Upload the CONTENTS of this folder to the root of the GitHub repository.
 Do not upload the outer folder or the ZIP itself.
