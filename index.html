@@ -196,6 +196,21 @@
     }
 
 
+
+    /* Confirm details before sending */
+    .confirm-overlay { position:fixed; inset:0; z-index:3000; display:none; align-items:center; justify-content:center; padding:18px; background:rgba(8,9,7,.78); }
+    .confirm-overlay.is-open { display:flex; }
+    .confirm-box { width:min(520px,100%); max-height:90vh; overflow-y:auto; background:#20221b; border:1px solid rgba(201,173,114,.55); padding:30px; box-shadow:0 24px 70px rgba(0,0,0,.6); }
+    .confirm-box h2 { font-size:28px; margin:0 0 10px; }
+    .confirm-box > p { font-size:14px; margin:0 0 20px; }
+    .confirm-rows { border-top:1px solid var(--line); margin-bottom:24px; }
+    .confirm-row { display:grid; grid-template-columns:130px 1fr; gap:14px; padding:12px 0; border-bottom:1px solid rgba(255,255,255,.08); font-size:14px; }
+    .confirm-row span { color:var(--soft); font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding-top:3px; }
+    .confirm-row strong { color:var(--ink); font-weight:500; word-break:break-word; }
+    .confirm-actions { display:flex; flex-direction:column; gap:10px; }
+    .confirm-actions .btn { width:100%; }
+    @media (max-width:700px) { .confirm-box { padding:24px 20px; } .confirm-row { grid-template-columns:1fr; gap:3px; } }
+
     /* Cookie consent interface */
     .cookie-banner { position: fixed; z-index: 2000; left: 22px; bottom: 22px; width: min(470px, calc(100vw - 32px)); padding: 25px; background: #20221b; border: 1px solid rgba(201,173,114,.55); box-shadow: 0 18px 60px rgba(0,0,0,.55); color: var(--ink); display: none; }
     .cookie-banner.is-visible { display: block; }
@@ -282,7 +297,7 @@
         <h2>A lineage rooted in tradition. <span class="gold">A knowledge passed through generations.</span></h2>
       </div>
       <div>
-        <p>Noah's Ark belongs to the the Jewish priestly lineage.</p>
+        <p>Noah's Ark belongs to the Jewish priestly lineage.</p>
         <p>Alongside this family heritage, Kabbalistic knowledge and spiritual teachings have been preserved and passed down from one generation to the next. Today, this inherited tradition informs our work with relationships and marriage.</p>
         <p>We draw on this knowledge to explore compatibility, emotional and relational patterns, and the deeper dynamics that can influence a couple's connection. Each inquiry is considered individually, with care and clear expectations.</p>
       </div>
@@ -292,7 +307,7 @@
   <div class="trust-strip">
     <div class="wrap trust-items">
       <div class="trust-item"><strong>Individual Assessment</strong>No one-size-fits-all recommendation</div>
-      <div class="trust-item"><strong>Generational Tradition</strong>Kabbalistic knowledge passed down in genartions </div>
+      <div class="trust-item"><strong>Generational Tradition</strong>Kabbalistic knowledge passed down in generations </div>
       <div class="trust-item"><strong>Clear Expectations</strong>No guaranteed outcomes or pressure to proceed</div>
     </div>
   </div>
@@ -532,6 +547,19 @@
 </footer>
 
 
+
+<div class="confirm-overlay" id="confirmOverlay" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+  <div class="confirm-box">
+    <h2 id="confirmTitle">Please confirm your details</h2>
+    <p>A member of Noah's Ark will contact you on WhatsApp or by email. Please make sure these details are correct, so we can reach you.</p>
+    <div class="confirm-rows" id="confirmRows"></div>
+    <div class="confirm-actions">
+      <button type="button" class="btn" id="confirmSend">Yes, these details are correct. Send my request</button>
+      <button type="button" class="btn btn-outline" id="confirmEdit">Edit my details</button>
+    </div>
+  </div>
+</div>
+
 <div class="cookie-banner" id="cookieBanner" role="dialog" aria-modal="false" aria-labelledby="cookieTitle" aria-describedby="cookieDescription">
   <h2 id="cookieTitle">Your Privacy Matters</h2>
   <p id="cookieDescription">We use essential storage to operate this website. With your permission, Google Analytics helps us understand website use and Google Ads helps measure advertising. You can accept all, reject optional cookies, or choose your preferences.</p>
@@ -565,7 +593,15 @@
   const form = document.getElementById('leadForm');
   const statusBox = document.getElementById('formStatus');
   const submitBtn = document.getElementById('submitBtn');
-  form.addEventListener('submit', async (event) => {
+  const confirmOverlay = document.getElementById('confirmOverlay');
+  const confirmRows = document.getElementById('confirmRows');
+  const confirmSend = document.getElementById('confirmSend');
+  const confirmEdit = document.getElementById('confirmEdit');
+  function closeConfirm() { confirmOverlay.classList.remove('is-open'); }
+  confirmEdit.addEventListener('click', () => { closeConfirm(); document.getElementById('fullName').focus(); });
+  confirmOverlay.addEventListener('click', (event) => { if (event.target === confirmOverlay) closeConfirm(); });
+  document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeConfirm(); });
+  form.addEventListener('submit', (event) => {
     event.preventDefault();
     statusBox.className = 'form-status';
     statusBox.textContent = '';
@@ -574,9 +610,28 @@
     if (!whatsapp && !email) {
       statusBox.textContent = 'Please enter a WhatsApp number or an email address so we can contact you.';
       statusBox.classList.add('show', 'error');
-      (!whatsapp ? document.getElementById('whatsapp') : document.getElementById('email')).focus();
+      document.getElementById('whatsapp').focus();
       return;
     }
+    const rows = [
+      ['Full name', document.getElementById('fullName').value.trim()],
+      ['WhatsApp', whatsapp || 'Not provided'],
+      ['Email', email || 'Not provided']
+    ];
+    confirmRows.innerHTML = '';
+    rows.forEach(([label, value]) => {
+      const row = document.createElement('div');
+      row.className = 'confirm-row';
+      const span = document.createElement('span'); span.textContent = label;
+      const strong = document.createElement('strong'); strong.textContent = value;
+      row.append(span, strong);
+      confirmRows.appendChild(row);
+    });
+    confirmOverlay.classList.add('is-open');
+    confirmSend.focus();
+  });
+  confirmSend.addEventListener('click', async () => {
+    closeConfirm();
     submitBtn.disabled = true;
     submitBtn.textContent = 'Sending your request…';
     try {
@@ -586,9 +641,8 @@
         headers: { 'Accept': 'application/json' }
       });
       if (response.ok) {
-        form.reset();
-        statusBox.textContent = 'Thank you. Your request has been received. We will review it and contact you using the details you provided.';
-        statusBox.classList.add('show');
+        window.location.href = 'thankyou.html';
+        return;
       } else {
         let message = 'We could not submit your request. Please try again in a moment.';
         try {
@@ -613,7 +667,7 @@
 /* Basic Google Consent Mode v2. GTM is not requested until the visitor opts in to Analytics and/or Advertising. */
 (function () {
   const GTM_ID = 'GTM-5BJ6KJS8';
-const KEY = 'cohen_family_cookie_consent_v1';
+const KEY = 'noah_ark_cookie_consent_v1';
   const banner = document.getElementById('cookieBanner');
   if (!banner) return;
   const prefs = document.getElementById('cookiePrefs');
